@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Css Generator</title>
+    <link rel="icon" href="css_generator_icon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="box.shadow.css">
+
+</head>
+<body>
+    <nav>
+        <div>
+            <h1>CSS Generator</h1>
+        </div>
+    </nav>
+    <div class="props">
+        <a href="home.html">Home</a>
+        <a href="box-shadow.html" >Box Shadow</a>
+        <a href="text-shadow.html" >Text Shadow</a>
+        <a href="gradient.html" class="props1">Gradient</a>
+        <a href="border.html">Border</a>
+        <a href="border-radius.html">Border radius</a>
+        <a href="transform.html">Transform</a>
+        <a href="filter.html">Filter</a>
+    </div>
+
+    <section>
+        <div class="row">
+            <div class="col col-4">
+                <div class="w">
+                    <h5>Box Shadow Options</h3>
+                </div>
+                <div class="inp-list" id="inp-list">
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Horizontal Shadow Length</h6>
+                            <select name="" id="list">
+                                <option value="linear">Linear</option>
+                                <option value="radial">Radial</option>
+                                <option value="Repeating-Linear">Repeating-Linear</option>
+                                <option value="Repeating-Radial">Repeating-Radial</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Degree</h6>
+                            <h6 id="degree-value">0 deg</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-360" id="degree" max="360" step="1">
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Start Color</h6>
+                            <h6 id="st-color-value"></h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="color" id="st-color">
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>End color</h6>
+                            <h6 id="end-color-value"></h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="color" id="end-color">
+                        </div>
+                    </div>
+                    <div class="fld-1" id="extra">
+                        <div class="fld-1-1">
+                            <h6>End color</h6>
+                            <h6 id="extra-color-value"></h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="color" id="extra-color">
+                        </div>
+                    </div>
+
+                </div>
+
+                <button id="add" onclick="addcolor()">add color</button>
+
+            </div>
+            <div class="col col-8">
+                <div class="gra" id="box"></div>
+                <div class="code" id="code"></div>
+                <button>Copy</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="gradient.js"></script>
+</body>
+</html>

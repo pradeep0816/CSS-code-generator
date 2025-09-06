@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform Css Generator</title>
+    <link rel="icon" href="css_generator_icon.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="box.shadow.css">
+
+</head>
+
+<body>
+    <nav>
+        <div>
+            <h1>CSS Generator</h1>
+        </div>
+    </nav>
+    <div class="props">
+        <a href="home.html">Home</a>
+        <a href="box-shadow.html">Box Shadow</a>
+        <a href="text-shadow.hml">Text Shadow</a>
+        <a href="gradient.html">Gradient</a>
+        <a href="border.html">Border</a>
+        <a href="border-radius.html">Border radius</a>
+        <a href="transform.html" class="props1">Transform</a>
+        <a href="filter.html">Filter</a>
+    </div>
+
+    <section>
+        <div class="row">
+            <div class="col col-4">
+                <div>
+                    <h5>Box Shadow Options</h3>
+                </div>
+                <div class="inp-list">
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Rotate</h6>
+                            <h6 id="rotate-value">0deg</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="0" max="360" step="1" value="0" id="rotate">
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Scale</h6>
+                            <h6 id="scale-value">0</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="0.1" max="2" step="0.01" value="1" id="scale">
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Skew</h6>
+                            <h6 id="skew-value">0deg</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-180" max="180" step="1" value="0" id="skew">
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Translate X</h6>
+                            <h6 id="translate-x-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-200" max="400" step="1" value="0" id="translate-x">
+                        </div>
+                    </div>
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Translate Y</h6>
+                            <h6 id="translate-y-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-200" max="400" step="1" value="0" id="translate-y">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-8">
+                <div class="bo" id="box"></div>
+                <div class="code" id="code"></div>
+                <button>Copy</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="transform.js"></script>
+</body>
+
+</html>

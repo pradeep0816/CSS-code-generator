@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Shadow css Generator</title>
+    <link rel="icon" href="css_generator_icon.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="box.shadow.css">
+</head>
+
+<body>
+    <nav>
+        <div>
+            <h1>CSS Generator</h1>
+        </div>
+    </nav>
+    <div class="props">
+        <a href="home.html">Home</a>
+        <a href="box-shadow.html" class="props1">Box Shadow</a>
+        <a href="text-shadow.html">Text Shadow</a>
+        <a href="gradient.html">Gradient</a>
+        <a href="border.html">Border</a>
+        <a href="border-radius.html">Border radius</a>
+        <a href="transform.html">Transform</a>
+        <a href="filter.html">Filter</a>
+    </div>
+    <section>
+        <div class="row">
+            <div class="col col-4">
+                <div>
+                    <h5>Box Shadow Options</h3>
+                </div>
+
+                <div class="inp-list">
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Horizontal Shadow Length</h6>
+                            <h6 id="hori-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-200" max="200" step="1" id="hori" value="0">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>vertical Shadow Length</h6>
+                            <h6 id="vertical-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" id="vertical" min="-200" max="200" value="0" step="1">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Blur radius</h6>
+                            <h6 id="blur-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" id="blur" min="0" max="250" value="1" step="1">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Spread Radius</h6>
+                            <h6 id="spread-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" id="spread" min="0" max="170" step="1" value="0">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Shadow color opacity</h6>
+                            <h6 id="opacity-value">1px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input  type="range" min="0" max="1" value="1"  step="0.01" id="opacity">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Shadow Color</h6>
+                            <h6 id="color-value"></h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="color" id="color">
+                        </div>
+                    </div>
+
+                    <div class="fld-1-1">
+                        <div>Inset</div>
+                        <div class="fld-1-1-0">
+                            <input type="checkbox" id="inset">
+                            <p id="inset-value">OFF</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="col col-8">
+                <div class="bo" id="box"></div>
+                <div class="code" id="code"></div>
+                <button>Copy</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="box-shadow.js"></script>
+</body>
+
+</html>

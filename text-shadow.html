@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Shadow Css Generator</title>
+    <link rel="icon" href="css_generator_icon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="box.shadow.css">
+
+</head>
+<body>
+    <nav>
+        <div>
+            <h1>CSS Generator</h1>
+        </div>
+    </nav>
+    <div class="props">
+        <a href="home.html">Home</a>
+        <a href="box-shadow.html" >Box Shadow</a>
+        <a href="text-shadow.html" class="props1">Text Shadow</a>
+        <a href="gradient.html">Gradient</a>
+        <a href="border.html">Border</a>
+        <a href="border-radius.html">Border radius</a>
+        <a href="transform.html">Transform</a>
+        <a href="filter.html">Filter</a>
+    </div>
+
+    <section>
+        <div class="row">
+            <div class="col col-4">
+                <div>
+                    <h5>Box Shadow Options</h5>
+                </div>
+                <div class="inp-list">
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Horizontal Shadow Length</h6>
+                            <h6 id="t-hori-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-200" max="200" id="t-hori" value="0" step="1">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>vertical Shadow Length</h6>
+                            <h6 id="t-vertical-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" min="-200" max="200" step="1" id="t-vertical">
+                        </div>
+                    </div>
+                    
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Blur radius</h6>
+                            <h6 id="t-blur-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" id="t-blur" min="0" value="0" max="200" step="1">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Shadow color opacity</h6>
+                            <h6 id="t-opacity-value">0px</h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="range" id="t-opacity" min="0" max="1" step="0.01">
+                        </div>
+                    </div>
+
+                    <div class="fld-1">
+                        <div class="fld-1-1">
+                            <h6>Color</h6>
+                            <h6 id="t-color-value"></h6>
+                        </div>
+                        <div class="fld-inp">
+                            <input type="color" id="t-color">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col col-8">
+                <div class="txt" id="text">This text is the preview text.</div>
+                <div class="code" id="t-code"></div>
+                <button>Copy</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- <script src="box-shadow.js"></script> -->
+     <script src="text.js"></script>
+</body>
+</html>

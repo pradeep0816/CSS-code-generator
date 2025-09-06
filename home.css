@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    user-select: none;
+}
+body{
+    background-color: #1A1A1A;
+    color: white;
+}
+a{
+    text-decoration: none;
+}
+@media (max-width:1700px) {
+    nav{
+        margin: 0 20px;
+        padding: 15px 80px;
+        border-radius: 0 0 10px 10px;
+        border-bottom: 2px solid #555252;
+        }
+    nav h1{
+        font-size: 30px;
+        color: orange;
+        text-shadow: 0 0 2px whitesmoke;
+        font-weight: 800;
+    }
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 50px 140px;
+        gap: 40px;
+        justify-content: center;
+        align-items: center;
+    }
+    .box{
+        width: 280px;
+        border-radius: 10px;
+        box-shadow:  0 0 4px white;
+        transition-duration: 0.5s;
+    }
+    .box:hover{
+        transform: scale(1.02);
+        background-color: #CADCAE;
+    }
+    .box div{
+        color: orange;
+        text-shadow: 0 0 2px whitesmoke;
+        padding: 50px 25px;
+        font-size: 30px;
+        font-weight: 600;
+        display: flex;
+        justify-content: center;
+    }
+    .foot{
+        padding: 20px 200px;
+        text-align: center;
+    }
+}
+@media (max-width:800px) {
+    .container{
+        padding: 50px 70px;
+        gap: 30px;
+    }
+    .foot{
+        padding: 20px 90px;
+        text-align: justify;
+    }
+}
+
+@media (max-width:550px) {
+    nav{
+        margin: 0;
+        padding: 10px 25px;
+    }
+    nav h1{
+        font-size: 17px;
+    }
+    .container{
+        padding: 50px 40px;
+        gap: 0;
+    }
+    .box{
+        margin-bottom: 20px;
+    }
+    .foot{
+        padding: 20px 50px;
+        text-align: justify;
+
+        background: re;
+    }
+}
